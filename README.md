@@ -4,7 +4,7 @@
 
 > **Conceptual project.** There are no physical nodes and no customers. A fleet of 12 virtual camera nodes in a fictitious soybean field sends one photo count per hour during daylight, driven by Río Cuarto climate normals and published pest biology. The cloud side is real, though: real services, real infrastructure as code, real CI/CD, real monitoring. It continues the EcoCentinela proof of concept that reached the Red Bull Basement 2026 national final.
 
-**Live dashboard (read-only for visitors):** https://tablero-5kylw2oqmq-uc.a.run.app
+**Status:** the platform ran live on Cloud Run in November 2026 (screenshot below). The Google Cloud project was shut down in December 2026 so it stops costing money; everything in this repository redeploys it with Terraform (see the deployment section).
 
 ![Dashboard](docs/tablero.png)
 
